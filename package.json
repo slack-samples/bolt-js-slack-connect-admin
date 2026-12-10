@@ -28,7 +28,7 @@
     "mongoose": "^9.13.2"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "ngrok": "^4.3.3"
   }
 }
